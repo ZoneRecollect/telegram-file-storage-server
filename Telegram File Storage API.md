@@ -72,7 +72,7 @@ Once the container is running, open your browser and navigate to `http://localho
 
 ### 🔗 Ready to claim your free cloud?
 
-[![Get Server](https://img.shields.io/badge/☁️_GET_SERVER-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/QW4cG21yZKVp7aOvx)
+[![Get Server](https://img.shields.io/badge/☁️_GET_SERVER-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/x5jHJd64NqPMPa6TI)
 
 </div>
 
@@ -92,7 +92,7 @@ Because Telegram limits files to 2GB per bot message, the server implements a sm
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/QW4cG21yZKVp7aOvx)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/x5jHJd64NqPMPa6TI)
 
 </div>
 
@@ -145,7 +145,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and security gui
 
 ### 🚀 Start building your cloud today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-4A90E2?style=for-the-badge&logoColor=white)](https://share.google/QW4cG21yZKVp7aOvx)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-4A90E2?style=for-the-badge&logoColor=white)](https://share.google/x5jHJd64NqPMPa6TI)
 
 <sub>Crafted with precision and ❤️ by the Telegram File Storage Server community</sub>
 
